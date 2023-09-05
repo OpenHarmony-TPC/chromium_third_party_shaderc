@@ -1,0 +1,10 @@
+[
+    {
+        "Name": "chromium_third_party_shade",                   # 上游开源软件名全称
+        "License":          # 上游开源软件中包含的许可证信息
+        "License File": "LICENSE"     # 许可证所在文件路径
+        "Version Number": "e72186b66bb90ed06aaf15cbdc9a053581a0616b",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/google/shaderc.git@e72186b66bb90ed06aaf15cbdc9a053581a0616b",   # 上游软件包发布地址
+        "Description": "第三方软件shaderc"           # 开源软件功能描述
+    }
+]
