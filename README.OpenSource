@@ -8,4 +8,13 @@
         "Upstream URL": "https://chromium.googlesource.com/external/github.com/google/shaderc.git@e72186b66bb90ed06aaf15cbdc9a053581a0616b",
         "Description": "第三方软件shaderc"
     }
+    {
+        "Name": "shaderc",
+        "License": "ImageMagick", 
+        "License File": "LICENSE",
+        "Version Number": "e72186b66bb90ed06aaf15cbdc9a053581a0616b",
+        "Owner": "huangjiewen2@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/google/shaderc.git@e72186b66bb90ed06aaf15cbdc9a053581a0616b",
+        "Description": "第三方软件shaderc"
+    }
 ]
