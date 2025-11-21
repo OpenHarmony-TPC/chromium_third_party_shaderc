@@ -4,7 +4,7 @@
         "License": "Apache-2.0", 
         "License File": "LICENSE",
         "Version Number": "e72186b66bb90ed06aaf15cbdc9a053581a0616b",
-        "Owner": "huangjiewen2@huawei.com",
+        "Owner": "huamengzheng@huawei.com",
         "Upstream URL": "https://chromium.googlesource.com/external/github.com/google/shaderc.git@e72186b66bb90ed06aaf15cbdc9a053581a0616b",
         "Description": "第三方软件shaderc，运行在GUP上的一组指令，而GPU为Graphic Processing Unit图形处理单元"
     }
